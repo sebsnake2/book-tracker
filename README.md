@@ -345,7 +345,7 @@ npm run build
 
 Deployed version:
 
-`Буде додано після deployment`
+`https://book-tracker1-tau.vercel.app`
 
 Для deployment використовується Vercel.
 
